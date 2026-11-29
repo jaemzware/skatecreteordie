@@ -25265,6 +25265,22 @@
             "group": "ON"
         },
         {
+            "name": "Rainier Beach",
+            "address": "8825 Rainier Ave S, Seattle, WA 98118",
+            "id": "rainierbeachWA",
+            "builder": "Evergreen",
+            "sqft": "11,500 ft\u00b2",
+            "lights": "Lights.",
+            "covered": "No",
+            "url": "https://www.evergreenskateparks.com/rainier-beach-seattle-washington",
+            "elements": "Classic Evergreen moonscape with small street section.  ",
+            "pinimage": "evergreenlightspin",
+            "photos": "rainierbeachWA_PXL_20261010_181753213.jpg rainierbeachWA_PXL_20261010_181758350.MP.jpg rainierbeachWA_PXL_20261010_181823122.jpg rainierbeachWA_PXL_20261010_181826912.MP.jpg rainierbeachWA_PXL_20261010_181841668.jpg rainierbeachWA_PXL_20261010_181853846.jpg rainierbeachWA_PXL_20261010_181901957.jpg rainierbeachWA_PXL_20261010_181920228.jpg rainierbeachWA_PXL_20261010_181923663.jpg rainierbeachWA_PXL_20261010_181933274.jpg rainierbeachWA_PXL_20261010_181948123.jpg rainierbeachWA_PXL_20261010_181950886.jpg rainierbeachWA_PXL_20261010_182010185.jpg rainierbeachWA_PXL_20261010_182016543.jpg",
+            "latitude": "47.525186330848",
+            "longitude": "-122.271922825185",
+            "group": "WA"
+        },
+        {
             "name": "Rampen \u2013 Ebeltoft",
             "address": "Adelgade 39, 8400 Ebeltoft, Denmark",
             "id": "Rampen \u2013 EbeltoftDK",
