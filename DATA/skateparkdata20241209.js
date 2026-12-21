@@ -30577,6 +30577,22 @@
             "group": "WA"
         },
         {
+            "name": "Yakima, WA - Selah Creek Rest Area Eastbound",
+            "address": "I-82, Yakima, WA 98901",
+            "id": "Spot000000076",
+            "builder": "Washington State",
+            "sqft": "100 ft\u00b2",
+            "lights": "Yes",
+            "covered": "No",
+            "url": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/selah-creek-i-82-eastbound",
+            "elements": "Hand rail",
+            "pinimage": "spotlightspin",
+            "photos": "yakimarestarea1.jpg yakimarestarea2.jpg yakimarestarea3.jpg yakimarestarea4.jpg",
+            "latitude": "46.6981205120327",
+            "longitude": "-120.443506928208",
+            "group": "WA"
+        },
+        {
             "name": "YAL SKATEPARK",
             "address": "1015 W 119th St, Los Angeles, CA 90044, US",
             "id": "YALSKATEPARK",
